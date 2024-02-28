@@ -21,9 +21,9 @@ Route::get('getfileurl', [fileUploadController::class, 'getfileurl']);
 Route::post('multiplefileupload', [fileUploadController::class, 'multiplefileupload']);
 Route::delete('deletefile', [fileUploadController::class, 'deletefile']);
 Route::post('deletemultiplefiles', [fileUploadController::class, 'deletemultiplefiles']);
-//for temporaryUrl
-Route::get('getfiletemurl', [fileUploadController::class, 'getfiletemurl']);
-
+Route::post('multiplegetfile', [fileUploadController::class, 'multiplegetfile']);
+Route::post('fileuploadpublic', [fileUploadController::class, 'fileuploadpublic']);
+Route::get('getfilepublic', [fileUploadController::class, 'getfilepublic']);
 
 Route::middleware('auth:sanctum')->get('/user', function (Request $request) {
     return $request->user();
