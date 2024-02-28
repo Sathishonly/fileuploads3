@@ -211,5 +211,4 @@ class fileUploadController extends Controller
             }
         }
     }
-
 }
